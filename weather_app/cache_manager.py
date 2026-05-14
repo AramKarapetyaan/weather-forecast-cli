@@ -17,6 +17,7 @@ def load_cache():
 
 
 def save_cache(cache_data):
+    CACHE_FILE.parent.mkdir(parents=True, exist_ok=True)
     with open(CACHE_FILE, "w") as file:
         json.dump(cache_data, file, indent=4)
 
